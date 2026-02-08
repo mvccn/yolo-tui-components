@@ -1,0 +1,18 @@
+[package]
+name = "yolo-tui-components"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+publish = false
+license = "Apache-2.0"
+readme = "README.md"
+description = "Shared Ratatui TUI components (layout, panes, scrollbars, tables, tabs, status, and themes)."
+repository = "https://github.com/mvccn/yolo-tui-components"
+
+[dependencies]
+ratatui = "0.29.0"
+unicode-width = "0.2"
+crossterm = "0.28.1"
+
+[dev-dependencies]
+pretty_assertions = "1.4.1"
